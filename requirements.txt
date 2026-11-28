@@ -1,0 +1,12 @@
+pyttsx3>=2.90
+SpeechRecognition>=3.10
+requests>=2.31
+beautifulsoup4>=4.12
+PyAutoGUI>=0.9.54
+plyer>=2.1
+pygame>=2.5
+pillow>=10.0
+matplotlib>=3.8
+# Optional for microphone input on Windows:
+# PyAudio>=0.2.14
+
